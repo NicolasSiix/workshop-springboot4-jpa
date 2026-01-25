@@ -94,7 +94,7 @@ public class Product implements Serializable {
 		return categories;
 	}
 
-	@JsonIgnore
+	@JsonIgnore 
 	public Set<Order> getOders() {
 		Set<Order> set = new HashSet<>();
 			for(OrderItem x : items) {
